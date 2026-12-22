@@ -1,0 +1,1311 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="neon_noir">
+  <title>Bug Bounty Hunter Blueprint &amp; Learning Portal</title>
+
+  <!-- Google Fonts: Sora, Inter, Space Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-container">
+    
+    <!-- ==========================================================================
+         TERMINAL HUD & MASTHEAD
+         ========================================================================== -->
+    <header class="hud-header">
+      <div class="hud-topbar">
+        <div class="terminal-badge">
+          <span class="pulse-dot"></span>
+          <span>CYBER OPERATIONAL PROTOCOL // UK-EN // SPEC 2026</span>
+        </div>
+        <div class="terminal-badge">
+          <span>SOURCE: CYBER MIND SPACE ROADMAP FRAMEWORK</span>
+        </div>
+      </div>
+
+      <div class="hero-title-group">
+        <span class="mono-label hero-badge-tag">// OFFENSIVE SECURITY COMPENDIUM</span>
+        <h1>Bug Bounty Hunter Blueprint &amp; Learning Portal</h1>
+        <p class="hero-subtitle">
+          An authoritative, interactive technical cheatsheet and 6-month operational roadmap engineered for aspiring security researchers, penetration testers, and ethical vulnerability hunters.
+        </p>
+      </div>
+
+      <!-- Real-time Hunter Metrics HUD -->
+      <div class="metrics-bar">
+        <div class="metric-tile">
+          <span class="mono-label">READINESS INDEX</span>
+          <div class="val" id="hud-readiness-val">0 <span class="unit">%</span></div>
+          <div class="global-progress-wrap">
+            <div class="global-progress-fill" id="hud-progress-bar"></div>
+          </div>
+        </div>
+
+        <div class="metric-tile cyan">
+          <span class="mono-label">CHECKPOINTS REACHED</span>
+          <div class="val" id="hud-checkpoints-val">0 <span class="unit">/ 24 complete</span></div>
+        </div>
+
+        <div class="metric-tile yellow">
+          <span class="mono-label">QUIZ MASTERY</span>
+          <div class="val" id="hud-quiz-val">0 <span class="unit">/ 6 solved</span></div>
+        </div>
+
+        <div class="metric-tile green">
+          <span class="mono-label">DAILY DISCIPLINE</span>
+          <div class="val" id="hud-habits-val">0 <span class="unit">/ 6 habits</span></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==========================================================================
+         STICKY NAVIGATION BAR
+         ========================================================================== -->
+    <nav class="portal-nav" aria-label="Portal Navigation">
+      <div class="portal-nav-scroll">
+        <button class="portal-nav-btn active" onclick="scrollToSection('mindset')">
+          <i data-lucide="shield-alert" style="width:14px;height:14px"></i> Mindset &amp; Ethics
+        </button>
+        <button class="portal-nav-btn" onclick="scrollToSection('architecture')">
+          <i data-lucide="layers" style="width:14px;height:14px"></i> 5-Stage Architecture
+        </button>
+        <button class="portal-nav-btn" onclick="scrollToSection('roadmap')">
+          <i data-lucide="calendar" style="width:14px;height:14px"></i> 6-Month Roadmap
+        </button>
+        <button class="portal-nav-btn" onclick="scrollToSection('cheatsheet')">
+          <i data-lucide="terminal" style="width:14px;height:14px"></i> Terminology Cheatsheet
+        </button>
+        <button class="portal-nav-btn" onclick="scrollToSection('quiz')">
+          <i data-lucide="check-circle-2" style="width:14px;height:14px"></i> Knowledge Check
+        </button>
+        <button class="portal-nav-btn" onclick="scrollToSection('resources')">
+          <i data-lucide="database" style="width:14px;height:14px"></i> Master Resources
+        </button>
+        <button class="portal-nav-btn" onclick="scrollToSection('legal')">
+          <i data-lucide="file-check" style="width:14px;height:14px"></i> Scope &amp; Legal
+        </button>
+        <button class="portal-nav-btn" onclick="scrollToSection('habits')">
+          <i data-lucide="clock" style="width:14px;height:14px"></i> Daily Habits Tracker
+        </button>
+      </div>
+    </nav>
+
+    <!-- ==========================================================================
+         SECTION 1: OVERVIEW & ETHICAL HACKER MINDSET
+         ========================================================================== -->
+    <section id="mindset" class="portal-section">
+      <div class="section-header">
+        <span class="mono-label section-tag">// SECTION 01: FOUNDATION STORY</span>
+        <h2>The Ethical Pivot &amp; The Hunter's Mindset</h2>
+        <p>Turning subterranean knowledge into legitimate enterprise security compensation.</p>
+      </div>
+
+      <!-- Case study story banner -->
+      <div class="story-banner">
+        <div>
+          <span class="mono-label" style="color:var(--primary);margin-bottom:0.25rem;display:block;">CASE STUDY: THE TURNING POINT</span>
+          <h3 style="font-size:1.35rem;margin-bottom:var(--space-sm);">From Outlaw to Legitimate $2,000,000/yr Security Researcher</h3>
+          <p style="font-size:0.92rem;line-height:1.6;">
+            In 2002, a notorious young hacker known as Thomas was arrested for illicit intrusions with the underground syndicate <em>World of Hell</em>. Rather than remaining locked into malicious criminality, he channeled his technical acumen into the sanctioned bug bounty landscape. Fast-forward to the present: he generates in excess of <strong>$2,000,000 annually</strong> through legal bounties.
+          </p>
+          <p style="font-size:0.88rem;color:var(--on-surface-variant);margin-top:var(--space-sm);">
+            Large-scale enterprises would rather compensate ethical hunters handsomely than risk devastating data breaches.
+          </p>
+        </div>
+        <div class="story-stat-box">
+          <div class="story-stat-number">&gt;$2M</div>
+          <span class="mono-label">Annual Legitimate Bounties</span>
+        </div>
+      </div>
+
+      <!-- Mindset rules grid -->
+      <div class="grid-3col">
+        <div class="cyber-card">
+          <span class="mono-label" style="color:var(--secondary);">CORE RULE #1</span>
+          <h4 style="margin:var(--space-xs) 0 var(--space-sm);">Never Skip the Foundation</h4>
+          <p style="font-size:0.88rem;">
+            Big beginners rush straight into automated scanning tools without understanding how networking, browsers, and servers interact. If you cannot explain the HTTP request lifecycle or TCP handshakes, you cannot spot nuanced business logic flaws.
+          </p>
+        </div>
+
+        <div class="cyber-card">
+          <span class="mono-label" style="color:var(--tertiary);">CORE RULE #2</span>
+          <h4 style="margin:var(--space-xs) 0 var(--space-sm);">One Bug Class at a Time</h4>
+          <p style="font-size:0.88rem;">
+            Do not scatter your focus across 20 vulnerability types concurrently. Pick a single vector—such as SQL Injection or IDOR—and dissect its theoretical anatomy, test variations on PortSwigger labs, and hunt until it becomes second nature.
+          </p>
+        </div>
+
+        <div class="cyber-card">
+          <span class="mono-label" style="color:var(--positive);">CORE RULE #3</span>
+          <h4 style="margin:var(--space-xs) 0 var(--space-sm);">Curate Your Digital Feed</h4>
+          <p style="font-size:0.88rem;">
+            Your psychological mindset mirrors the content you ingest. Purge sensationalist noise and distractions from your social timelines; curate accounts exclusively around verified infosec researchers, disclosed writeups, and technical breakdowns.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 2: 5-STAGE LEARNING ARCHITECTURE
+         ========================================================================== -->
+    <section id="architecture" class="portal-section">
+      <div class="section-header">
+        <span class="mono-label section-tag">// SECTION 02: CURRICULUM BLUEPRINT</span>
+        <h2>The 5-Stage Learning Architecture</h2>
+        <p>A systematic progression from low-level systems up to advanced offensive exploit chains.</p>
+      </div>
+
+      <!-- Stage tab navigation -->
+      <div class="stage-tab-controls">
+        <button class="stage-tab-btn active" onclick="switchStage(1)">
+          <i data-lucide="cpu" style="width:14px;height:14px"></i> Stage 1: Systems &amp; Networking
+        </button>
+        <button class="stage-tab-btn" onclick="switchStage(2)">
+          <i data-lucide="code" style="width:14px;height:14px"></i> Stage 2: Web Tech &amp; Scripting
+        </button>
+        <button class="stage-tab-btn" onclick="switchStage(3)">
+          <i data-lucide="crosshair" style="width:14px;height:14px"></i> Stage 3: Burp Suite Mastery
+        </button>
+        <button class="stage-tab-btn" onclick="switchStage(4)">
+          <i data-lucide="shield-alert" style="width:14px;height:14px"></i> Stage 4: OWASP Vulnerabilities
+        </button>
+        <button class="stage-tab-btn" onclick="switchStage(5)">
+          <i data-lucide="award" style="width:14px;height:14px"></i> Stage 5: VDPs &amp; Report Craft
+        </button>
+      </div>
+
+      <!-- Stage 1 Content -->
+      <div id="stage-panel-1" class="stage-content-panel active">
+        <div class="cyber-card">
+          <div class="grid-2col">
+            <div>
+              <span class="mono-label">STAGE 1: HARDWARE, OS &amp; PROTOCOLS</span>
+              <h3 style="margin:var(--space-xs) 0 var(--space-sm);">The Unshakeable Base</h3>
+              <p style="font-size:0.9rem;margin-bottom:var(--space-md);">
+                Before targeting a web server, you must comprehend how packets traverse the physical and logical layers. Learn router/switch packet forwarding, subnetting, MAC addressing, and the difference between IPv4 and IPv6 headers.
+              </p>
+              <ul style="font-size:0.88rem;color:var(--on-surface-variant);padding-left:1.2rem;line-height:1.7;">
+                <li><strong>Hardware &amp; Boot Process:</strong> CPU execution cycles, RAM memory addressing, GPU pipelines, and BIOS/UEFI initialization.</li>
+                <li><strong>Operating Systems:</strong> Linux command-line mastery (OverTheWire Bandit levels 1–20), file permissions, piping (<code>|</code>), <code>grep</code>, <code>find</code>, <code>netstat</code>.</li>
+                <li><strong>The 7-Layer OSI &amp; TCP/IP Models:</strong> Encapsulation, decapsulation, ports, sockets, and protocol overhead.</li>
+              </ul>
+            </div>
+
+            <!-- Handshake interactive widget -->
+            <div class="handshake-sim">
+              <span class="mono-label" style="color:var(--secondary);">INTERACTIVE DEMO: TCP 3-WAY HANDSHAKE</span>
+              <p style="font-size:0.82rem;margin-top:0.25rem;">Observe how client and server synchronize state prior to exchanging HTTP application data.</p>
+              
+              <div class="handshake-nodes">
+                <div class="handshake-node" id="sim-client-node">
+                  <i data-lucide="laptop" style="width:24px;height:24px;color:var(--secondary);margin-bottom:0.25rem;"></i>
+                  <div style="font-size:0.85rem;font-weight:600;">Hacker Client</div>
+                  <span class="mono-label" style="font-size:0.65rem;">192.168.1.105</span>
+                </div>
+                <div style="text-align:center;">
+                  <button class="btn-cyber cyan" style="font-size:0.75rem;padding:0.4rem 0.8rem;" onclick="triggerHandshakeStep()">
+                    Step Packet &rarr;
+                  </button>
+                </div>
+                <div class="handshake-node" id="sim-server-node">
+                  <i data-lucide="server" style="width:24px;height:24px;color:var(--primary);margin-bottom:0.25rem;"></i>
+                  <div style="font-size:0.85rem;font-weight:600;">Target Server</div>
+                  <span class="mono-label" style="font-size:0.65rem;">Port 443 (HTTPS)</span>
+                </div>
+              </div>
+
+              <div class="handshake-step-display" id="handshake-status-text">
+                <span style="color:var(--on-surface-variant);">Status: Connection closed. Click "Step Packet" to initiate SYN packet.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stage 2 Content -->
+      <div id="stage-panel-2" class="stage-content-panel">
+        <div class="cyber-card">
+          <span class="mono-label">STAGE 2: APPLICATION RUNTIMES &amp; LANGUAGES</span>
+          <h3 style="margin:var(--space-xs) 0 var(--space-sm);">Scripting for Vulnerability Discovery, Not Software Engineering</h3>
+          <p style="font-size:0.9rem;margin-bottom:var(--space-md);">
+            You do <em>not</em> need to spend two years mastering full-stack software development before starting. Focus specifically on reading client/server code, spotting sanitisation oversights, and automating reconnaissance pipelines.
+          </p>
+
+          <div class="grid-3col">
+            <div class="metric-tile" style="border-left-color:var(--primary);">
+              <span class="mono-label">FRONT-END TRIAD</span>
+              <h4 style="margin:0.25rem 0;">HTML, CSS &amp; JavaScript</h4>
+              <p style="font-size:0.82rem;color:var(--on-surface-variant);">
+                Vital for client-side attacks. Learn DOM event handling, cookie scopes, local storage sinks, and how user-controlled inputs break out of HTML tags or JavaScript string contexts to trigger Cross-Site Scripting (XSS).
+              </p>
+            </div>
+
+            <div class="metric-tile" style="border-left-color:var(--secondary);">
+              <span class="mono-label">SERVER LOGIC &amp; DB</span>
+              <h4 style="margin:0.25rem 0;">PHP &amp; Structured Query Language</h4>
+              <p style="font-size:0.82rem;color:var(--on-surface-variant);">
+                A vast proportion of the web is powered by PHP and relational databases (MySQL, PostgreSQL). Learn SELECT/UNION/WHERE constructs to intuitively spot SQL Injections and parameter tampering.
+              </p>
+            </div>
+
+            <div class="metric-tile" style="border-left-color:var(--tertiary);">
+              <span class="mono-label">AUTOMATION ENGINE</span>
+              <h4 style="margin:0.25rem 0;">Python &amp; Bash Piping</h4>
+              <p style="font-size:0.82rem;color:var(--on-surface-variant);">
+                Build custom wordlists, write multi-threaded fuzzers with <code>requests</code>, and chain command-line tools together using Unix pipes (<code>httpx</code>, <code>subfinder</code>, <code>nuclei</code>).
+              </p>
+            </div>
+          </div>
+
+          <div class="code-snippet-box">
+            <span style="color:var(--tertiary);"># Recommended Study Allocation Ratio:</span><br>
+            <span style="color:var(--secondary);">1 Hour</span> Scripting &amp; Tool Engineering + <span style="color:var(--primary);">3 Hours</span> Hands-on Exploitation Labs
+          </div>
+        </div>
+      </div>
+
+      <!-- Stage 3 Content -->
+      <div id="stage-panel-3" class="stage-content-panel">
+        <div class="cyber-card">
+          <span class="mono-label">STAGE 3: THE HUNTER'S PRIMARY WEAPON</span>
+          <h3 style="margin:var(--space-xs) 0 var(--space-sm);">Burp Suite: Deep-Dive Operational Breakdown</h3>
+          <p style="font-size:0.9rem;margin-bottom:var(--space-md);">
+            Burp Suite acts as an intercepting HTTP man-in-the-middle proxy positioned between your browser and the target server. Mastering Burp transforms abstract web requests into raw, malleable text streams that can be manipulated at will.
+          </p>
+
+          <div class="burp-matrix-grid">
+            <div class="burp-tool-card">
+              <span class="mono-label" style="color:var(--primary);">CORE COMPONENT 01</span>
+              <h4 style="margin:0.25rem 0;">Proxy &amp; Intercept</h4>
+              <p style="font-size:0.82rem;color:var(--on-surface-variant);">
+                Captures HTTP/HTTPS and WebSocket packets on the fly. Allows on-path modification of headers (e.g., <code>Origin</code>, <code>Host</code>, <code>User-Agent</code>) and POST body parameters before they hit the server.
+              </p>
+            </div>
+
+            <div class="burp-tool-card" style="border-top-color:var(--secondary);">
+              <span class="mono-label" style="color:var(--secondary);">CORE COMPONENT 02</span>
+              <h4 style="margin:0.25rem 0;">Repeater</h4>
+              <p style="font-size:0.82rem;color:var(--on-surface-variant);">
+                The workhorse of manual security analysis. Send individual HTTP requests, tweak payloads, and observe live status codes, headers, and body responses in real time without refreshing a browser.
+              </p>
+            </div>
+
+            <div class="burp-tool-card" style="border-top-color:var(--tertiary);">
+              <span class="mono-label" style="color:var(--tertiary);">CORE COMPONENT 03</span>
+              <h4 style="margin:0.25rem 0;">Intruder</h4>
+              <p style="font-size:0.82rem;color:var(--on-surface-variant);">
+                Automated customised attacks. Supports 4 distinct payload placement modes: <strong>Sniper</strong> (single position cycle), <strong>Battering Ram</strong> (same payload in all positions), <strong>Pitchfork</strong> (parallel wordlists), and <strong>Cluster Bomb</strong> (permutations).
+              </p>
+            </div>
+
+            <div class="burp-tool-card" style="border-top-color:var(--positive);">
+              <span class="mono-label" style="color:var(--positive);">CORE COMPONENT 04</span>
+              <h4 style="margin:0.25rem 0;">BApp Store &amp; Extender</h4>
+              <p style="font-size:0.82rem;color:var(--on-surface-variant);">
+                Community and professional extensions. Powerhouses include <em>Autorize</em> (for automated IDOR/authorisation testing), <em>Param Miner</em> (hidden parameter discovery), and <em>Turbo Intruder</em> (high-speed race condition discovery).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stage 4 Content -->
+      <div id="stage-panel-4" class="stage-content-panel">
+        <div class="cyber-card">
+          <span class="mono-label">STAGE 4: OWASP TOP 10 MASTERY</span>
+          <h3 style="margin:var(--space-xs) 0 var(--space-sm);">The Most Exploited Flaws in Web Applications</h3>
+          <p style="font-size:0.9rem;margin-bottom:var(--space-md);">
+            The Open Worldwide Application Security Project (OWASP) Top 10 documents the most critical security risks facing modern web environments. Observe how vulnerabilities shifted between the 2017 and 2021 releases:
+          </p>
+
+          <div class="grid-2col" style="margin-top:var(--space-md);">
+            <div class="cyber-card" style="background-color:var(--surface-container-low);">
+              <span class="mono-label" style="color:var(--on-surface-muted);">OWASP 2017 RANKING</span>
+              <ol style="margin-top:var(--space-sm);font-size:0.85rem;line-height:1.8;padding-left:1.2rem;color:var(--on-surface-variant);">
+                <li><strong>A01: Injection</strong> (SQLi, Command Injection)</li>
+                <li><strong>A02: Broken Authentication</strong></li>
+                <li><strong>A03: Sensitive Data Exposure</strong></li>
+                <li><strong>A04: XML External Entities (XXE)</strong></li>
+                <li><strong>A05: Broken Access Control</strong></li>
+                <li><strong>A06: Security Misconfiguration</strong></li>
+                <li><strong>A07: Cross-Site Scripting (XSS)</strong></li>
+                <li><strong>A08: Insecure Deserialisation</strong></li>
+                <li><strong>A09: Vulnerable Components</strong></li>
+                <li><strong>A10: Insufficient Logging</strong></li>
+              </ol>
+            </div>
+
+            <div class="cyber-card" style="background-color:var(--surface-container-low);border-color:var(--primary);">
+              <span class="mono-label" style="color:var(--primary);">OWASP 2021 RANKING (MODERN STANDARD)</span>
+              <ol style="margin-top:var(--space-sm);font-size:0.85rem;line-height:1.8;padding-left:1.2rem;color:var(--on-surface);">
+                <li><strong style="color:var(--secondary);">A01: Broken Access Control</strong> (Rose from #5 to #1!)</li>
+                <li><strong>A02: Cryptographic Failures</strong></li>
+                <li><strong>A03: Injection</strong> (Dropped to #3)</li>
+                <li><strong>A04: Insecure Design</strong> (New architectural focus)</li>
+                <li><strong>A05: Security Misconfiguration</strong></li>
+                <li><strong>A06: Vulnerable &amp; Outdated Components</strong></li>
+                <li><strong>A07: Identification &amp; Auth Failures</strong></li>
+                <li><strong>A08: Software &amp; Data Integrity Failures</strong></li>
+                <li><strong>A09: Security Logging &amp; Monitoring Failures</strong></li>
+                <li><strong style="color:var(--tertiary);">A10: Server-Side Request Forgery (SSRF)</strong> (New Entry)</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stage 5 Content -->
+      <div id="stage-panel-5" class="stage-content-panel">
+        <div class="cyber-card">
+          <span class="mono-label">STAGE 5: REAL-WORLD TESTING &amp; REPORT CRAFT</span>
+          <h3 style="margin:var(--space-xs) 0 var(--space-sm);">The "Low-Crowd VDP" Secret</h3>
+          <p style="font-size:0.9rem;margin-bottom:var(--space-md);">
+            Beginners often make the grave mistake of immediately attacking public bounty programmes paying $5,000 for remote code execution, competing against thousands of veteran hunters. The secret to early success is targeting <strong>Vulnerability Disclosure Programmes (VDPs)</strong>.
+          </p>
+
+          <div class="grid-3col">
+            <div class="cyber-card" style="background-color:var(--surface-container-low);">
+              <span class="mono-label" style="color:var(--secondary);">STRATEGY</span>
+              <h4 style="margin:0.25rem 0;">Target Less Crowded Targets</h4>
+              <p style="font-size:0.82rem;color:var(--on-surface-variant);">
+                VDPs reward reputation points, badges, and swag rather than immediate cash. Because mercenaries ignore them, duplicates drop by 80%, allowing you to validate your skills with zero pressure.
+              </p>
+            </div>
+
+            <div class="cyber-card" style="background-color:var(--surface-container-low);">
+              <span class="mono-label" style="color:var(--primary);">COMMUNITY INVITES</span>
+              <h4 style="margin:0.25rem 0;">Earn Private Invitations</h4>
+              <p style="font-size:0.82rem;color:var(--on-surface-variant);">
+                HackerOne and Bugcrowd invite hunters with consistent signal-to-noise ratios to private, invitation-only paid programmes. Just 3 to 5 verified VDP submissions unlock these lucrative private pipelines.
+              </p>
+            </div>
+
+            <div class="cyber-card" style="background-color:var(--surface-container-low);">
+              <span class="mono-label" style="color:var(--tertiary);">REPORT DISCIPLINE</span>
+              <h4 style="margin:0.25rem 0;">Write Flawless Triage Reports</h4>
+              <p style="font-size:0.82rem;color:var(--on-surface-variant);">
+                Security triagers are overwhelmed. A well-formatted submission with an executive summary, clear reproduction steps, realistic impact, and remediation code will always be prioritised and rewarded generously.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 3: 6-MONTH ROADMAP TIMELINE & MILESTONES
+         ========================================================================== -->
+    <section id="roadmap" class="portal-section">
+      <div class="section-header">
+        <span class="mono-label section-tag">// SECTION 03: STRUCTURED TIMELINE</span>
+        <h2>Interactive 6-Month Roadmap &amp; Checkpoints</h2>
+        <p>Tick off each milestone as you progress. Your hunter readiness score updates automatically.</p>
+      </div>
+
+      <div class="timeline-wrap">
+        
+        <!-- Month 1 -->
+        <div class="timeline-node">
+          <div class="timeline-dot"></div>
+          <div class="cyber-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--space-xs);">
+              <span class="mono-label" style="color:var(--primary);">MONTH 01 // WEEKS 01–04</span>
+              <span class="term-tag-pill">Est: 50–60 Hours</span>
+            </div>
+            <h3 style="margin:var(--space-xs) 0;">Hardware, Operating Systems &amp; Networking Core</h3>
+            <p style="font-size:0.88rem;">
+              Master the physical mechanisms of computing, command-line fluencies, and core network communication.
+            </p>
+
+            <ul class="checkpoint-list">
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-1-1')">
+                <input type="checkbox" id="cp-1-1" onclick="event.stopPropagation(); toggleCheckpoint('cp-1-1');">
+                <span class="cp-label" style="font-size:0.85rem;">Complete OverTheWire Bandit challenges from Level 0 through Level 20.</span>
+              </li>
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-1-2')">
+                <input type="checkbox" id="cp-1-2" onclick="event.stopPropagation(); toggleCheckpoint('cp-1-2');">
+                <span class="cp-label" style="font-size:0.85rem;">Solve TryHackMe "What is Networking" and "Networking Concepts" rooms.</span>
+              </li>
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-1-3')">
+                <input type="checkbox" id="cp-1-3" onclick="event.stopPropagation(); toggleCheckpoint('cp-1-3');">
+                <span class="cp-label" style="font-size:0.85rem;">Explain TCP 3-Way Handshake, SYN scanning, and OSI layer encapsulation from memory.</span>
+              </li>
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-1-4')">
+                <input type="checkbox" id="cp-1-4" onclick="event.stopPropagation(); toggleCheckpoint('cp-1-4');">
+                <span class="cp-label" style="font-size:0.85rem;">Watch Branch Education's deep breakdown on how CPU and memory hardware execute operations.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Month 2 -->
+        <div class="timeline-node">
+          <div class="timeline-dot"></div>
+          <div class="cyber-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--space-xs);">
+              <span class="mono-label" style="color:var(--secondary);">MONTH 02 // WEEKS 05–08</span>
+              <span class="term-tag-pill">Est: 50–60 Hours</span>
+            </div>
+            <h3 style="margin:var(--space-xs) 0;">Web Fundamentals, Architecture &amp; Practical Scripting</h3>
+            <p style="font-size:0.88rem;">
+              Learn how web browsers parse documents, issue asynchronous queries, and manage state cookies.
+            </p>
+
+            <ul class="checkpoint-list">
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-2-1')">
+                <input type="checkbox" id="cp-2-1" onclick="event.stopPropagation(); toggleCheckpoint('cp-2-1');">
+                <span class="cp-label" style="font-size:0.85rem;">Work through W3Schools modules for HTML, CSS, JavaScript basics, and SQL syntax.</span>
+              </li>
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-2-2')">
+                <input type="checkbox" id="cp-2-2" onclick="event.stopPropagation(); toggleCheckpoint('cp-2-2');">
+                <span class="cp-label" style="font-size:0.85rem;">Solve TryHackMe "Web Application Basics" lab (HTTP methods, headers, status codes).</span>
+              </li>
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-2-3')">
+                <input type="checkbox" id="cp-2-3" onclick="event.stopPropagation(); toggleCheckpoint('cp-2-3');">
+                <span class="cp-label" style="font-size:0.85rem;">Build a simple Python reconnaissance script using the <code>requests</code> library.</span>
+              </li>
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-2-4')">
+                <input type="checkbox" id="cp-2-4" onclick="event.stopPropagation(); toggleCheckpoint('cp-2-4');">
+                <span class="cp-label" style="font-size:0.85rem;">Inspect browser DevTools (Network, Console, Application/Storage) on 5 live websites.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Month 3 -->
+        <div class="timeline-node">
+          <div class="timeline-dot"></div>
+          <div class="cyber-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--space-xs);">
+              <span class="mono-label" style="color:var(--tertiary);">MONTH 03 // WEEKS 09–12</span>
+              <span class="term-tag-pill">Est: 60 Hours</span>
+            </div>
+            <h3 style="margin:var(--space-xs) 0;">Interception Tradecraft &amp; Burp Suite In-Depth</h3>
+            <p style="font-size:0.88rem;">
+              Install and calibrate your intercepting proxy, configure root CA certificates, and master manual request manipulation.
+            </p>
+
+            <ul class="checkpoint-list">
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-3-1')">
+                <input type="checkbox" id="cp-3-1" onclick="event.stopPropagation(); toggleCheckpoint('cp-3-1');">
+                <span class="cp-label" style="font-size:0.85rem;">Configure Burp Suite Community edition with browser proxy extension (FoxyProxy).</span>
+              </li>
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-3-2')">
+                <input type="checkbox" id="cp-3-2" onclick="event.stopPropagation(); toggleCheckpoint('cp-3-2');">
+                <span class="cp-label" style="font-size:0.85rem;">Practise intercepting, modifying POST requests, and re-issuing them through Burp Repeater.</span>
+              </li>
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-3-3')">
+                <input type="checkbox" id="cp-3-3" onclick="event.stopPropagation(); toggleCheckpoint('cp-3-3');">
+                <span class="cp-label" style="font-size:0.85rem;">Run Sniper and Pitchfork payload attacks in Burp Intruder against local test applications.</span>
+              </li>
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-3-4')">
+                <input type="checkbox" id="cp-3-4" onclick="event.stopPropagation(); toggleCheckpoint('cp-3-4');">
+                <span class="cp-label" style="font-size:0.85rem;">Deploy DVWA (Damn Vulnerable Web Application) or Metasploitable 2 in local virtual machines.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Month 4 -->
+        <div class="timeline-node">
+          <div class="timeline-dot"></div>
+          <div class="cyber-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--space-xs);">
+              <span class="mono-label" style="color:var(--data-4);">MONTH 04 // WEEKS 13–16</span>
+              <span class="term-tag-pill">Est: 60 Hours</span>
+            </div>
+            <h3 style="margin:var(--space-xs) 0;">Client-Side Vulnerabilities &amp; PortSwigger Academy</h3>
+            <p style="font-size:0.88rem;">
+              Dive into Cross-Site Scripting (XSS), Cross-Site Request Forgery (CSRF), and Clickjacking vulnerabilities.
+            </p>
+
+            <ul class="checkpoint-list">
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-4-1')">
+                <input type="checkbox" id="cp-4-1" onclick="event.stopPropagation(); toggleCheckpoint('cp-4-1');">
+                <span class="cp-label" style="font-size:0.85rem;">Solve all Apprentice-level Cross-Site Scripting (XSS) labs on PortSwigger Academy.</span>
+              </li>
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-4-2')">
+                <input type="checkbox" id="cp-4-2" onclick="event.stopPropagation(); toggleCheckpoint('cp-4-2');">
+                <span class="cp-label" style="font-size:0.85rem;">Distinguish between Reflected, Stored, and DOM-based XSS sinks and sources.</span>
+              </li>
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-4-3')">
+                <input type="checkbox" id="cp-4-3" onclick="event.stopPropagation(); toggleCheckpoint('cp-4-3');">
+                <span class="cp-label" style="font-size:0.85rem;">Read chapters 1 to 5 of Dafydd Stuttard's <em>Web Application Hacker's Handbook</em>.</span>
+              </li>
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-4-4')">
+                <input type="checkbox" id="cp-4-4" onclick="event.stopPropagation(); toggleCheckpoint('cp-4-4');">
+                <span class="cp-label" style="font-size:0.85rem;">Demonstrate how Content Security Policy (CSP) and <code>HttpOnly</code> cookies defend sessions.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Month 5 -->
+        <div class="timeline-node">
+          <div class="timeline-dot"></div>
+          <div class="cyber-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--space-xs);">
+              <span class="mono-label" style="color:var(--primary);">MONTH 05 // WEEKS 17–20</span>
+              <span class="term-tag-pill">Est: 60 Hours</span>
+            </div>
+            <h3 style="margin:var(--space-xs) 0;">Server-Side Exploitation: SQLi, IDOR &amp; SSRF</h3>
+            <p style="font-size:0.88rem;">
+              Tackle the high-severity vulnerabilities that command significant bounties and critical CVSS scores.
+            </p>
+
+            <ul class="checkpoint-list">
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-5-1')">
+                <input type="checkbox" id="cp-5-1" onclick="event.stopPropagation(); toggleCheckpoint('cp-5-1');">
+                <span class="cp-label" style="font-size:0.85rem;">Solve 10+ SQL Injection labs on PortSwigger Academy (Union-based, Error-based, Blind).</span>
+              </li>
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-5-2')">
+                <input type="checkbox" id="cp-5-2" onclick="event.stopPropagation(); toggleCheckpoint('cp-5-2');">
+                <span class="cp-label" style="font-size:0.85rem;">Master Broken Access Control &amp; IDOR parameter tampering in REST APIs.</span>
+              </li>
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-5-3')">
+                <input type="checkbox" id="cp-5-3" onclick="event.stopPropagation(); toggleCheckpoint('cp-5-3');">
+                <span class="cp-label" style="font-size:0.85rem;">Understand SSRF mechanisms against cloud instance metadata services (<code>169.254.169.254</code>).</span>
+              </li>
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-5-4')">
+                <input type="checkbox" id="cp-5-4" onclick="event.stopPropagation(); toggleCheckpoint('cp-5-4');">
+                <span class="cp-label" style="font-size:0.85rem;">Read Peter Yaworski's <em>Real-World Bug Hunting</em> case studies on disclosed findings.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Month 6 -->
+        <div class="timeline-node">
+          <div class="timeline-dot"></div>
+          <div class="cyber-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--space-xs);">
+              <span class="mono-label" style="color:var(--secondary);">MONTH 06 // WEEKS 21–24</span>
+              <span class="term-tag-pill">Est: 60+ Hours</span>
+            </div>
+            <h3 style="margin:var(--space-xs) 0;">Live Target Hunting, VDP Submissions &amp; Career Launch</h3>
+            <p style="font-size:0.88rem;">
+              Transition from laboratory sandboxes into legal live targets, hone your reconnaissance, and file professional reports.
+            </p>
+
+            <ul class="checkpoint-list">
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-6-1')">
+                <input type="checkbox" id="cp-6-1" onclick="event.stopPropagation(); toggleCheckpoint('cp-6-1');">
+                <span class="cp-label" style="font-size:0.85rem;">Register on HackerOne, Bugcrowd, and Intigriti; thoroughly review scope rules.</span>
+              </li>
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-6-2')">
+                <input type="checkbox" id="cp-6-2" onclick="event.stopPropagation(); toggleCheckpoint('cp-6-2');">
+                <span class="cp-label" style="font-size:0.85rem;">Select 2 low-crowd Vulnerability Disclosure Programmes (VDPs) and conduct thorough reconnaissance.</span>
+              </li>
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-6-3')">
+                <input type="checkbox" id="cp-6-3" onclick="event.stopPropagation(); toggleCheckpoint('cp-6-3');">
+                <span class="cp-label" style="font-size:0.85rem;">Discover, validate, and submit your first professional vulnerability report with complete PoC.</span>
+              </li>
+              <li class="checkpoint-item" onclick="toggleCheckpoint('cp-6-4')">
+                <input type="checkbox" id="cp-6-4" onclick="event.stopPropagation(); toggleCheckpoint('cp-6-4');">
+                <span class="cp-label" style="font-size:0.85rem;">Compile your portfolio writeups and CV for penetration testing / SOC analyst applications.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 4: EXPANDABLE KEY TERMINOLOGY CHEATSHEET
+         ========================================================================== -->
+    <section id="cheatsheet" class="portal-section">
+      <div class="section-header">
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:var(--space-md);">
+          <div>
+            <span class="mono-label section-tag">// SECTION 04: CHEATSHEET &amp; MECHANICS</span>
+            <h2>Essential Key Terminology &amp; Attack Vectors</h2>
+            <p>Expand each concept for architecture diagrams, attack mechanics, and defence strategies.</p>
+          </div>
+          <div>
+            <button class="btn-cyber" onclick="toggleAllTerms()">Toggle All Expanders</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Term 1: HTTP / HTTPS -->
+      <div class="term-card open" id="term-http">
+        <button class="term-header" onclick="toggleTerm('term-http')">
+          <div class="term-title-wrap">
+            <span class="mono-label" style="color:var(--secondary);">01</span>
+            <strong style="font-size:1.1rem;">HTTP / HTTPS (Hypertext Transfer Protocol Secure)</strong>
+            <span class="term-tag-pill proto">Protocol</span>
+          </div>
+          <i data-lucide="chevron-down" style="width:18px;height:18px"></i>
+        </button>
+        <div class="term-body">
+          <p style="font-size:0.88rem;margin-top:var(--space-md);">
+            The foundational stateless client-server protocol powering the World Wide Web. HTTPS layers TLS/SSL encryption over TCP to prevent plaintext wiretapping and tampering.
+          </p>
+          <div class="grid-2col" style="margin-top:var(--space-sm);">
+            <div>
+              <strong style="font-size:0.82rem;color:var(--secondary);">CRUCIAL HTTP METHODS IN BUG BOUNTY:</strong>
+              <ul style="font-size:0.82rem;color:var(--on-surface-variant);margin-top:0.25rem;padding-left:1rem;">
+                <li><code>GET</code>: Request resource without side-effects (often cached; query parameters exposed in logs).</li>
+                <li><code>POST</code>: Transmit data payload in request body (logins, submissions).</li>
+                <li><code>PUT / PATCH</code>: Create or replace / partially update server entity (prime target for parameter pollution).</li>
+                <li><code>OPTIONS</code>: Disclose allowed HTTP verbs (fundamental for discovering CORS misconfigurations).</li>
+              </ul>
+            </div>
+            <div>
+              <strong style="font-size:0.82rem;color:var(--primary);">KEY SECURITY HEADERS:</strong>
+              <ul style="font-size:0.82rem;color:var(--on-surface-variant);margin-top:0.25rem;padding-left:1rem;">
+                <li><code>Strict-Transport-Security (HSTS)</code>: Forces HTTPS connections.</li>
+                <li><code>Content-Security-Policy (CSP)</code>: Restricts scripts, styles, and iframe origins.</li>
+                <li><code>Set-Cookie Flags</code>: <code>HttpOnly</code> (blocks JS access), <code>Secure</code>, <code>SameSite</code>.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Term 2: TCP / IP -->
+      <div class="term-card" id="term-tcp">
+        <button class="term-header" onclick="toggleTerm('term-tcp')">
+          <div class="term-title-wrap">
+            <span class="mono-label" style="color:var(--secondary);">02</span>
+            <strong style="font-size:1.1rem;">TCP / IP (Transmission Control Protocol / Internet Protocol)</strong>
+            <span class="term-tag-pill proto">Networking</span>
+          </div>
+          <i data-lucide="chevron-down" style="width:18px;height:18px"></i>
+        </button>
+        <div class="term-body">
+          <p style="font-size:0.88rem;margin-top:var(--space-md);">
+            A connection-oriented protocol guaranteeing reliable, ordered packet delivery. Employs sequence numbers, checksums, and flow control. In contrast, UDP is stateless and connectionless.
+          </p>
+          <div class="code-snippet-box">
+            // The 3-Way Handshake Connection Lifecycle:<br>
+            Client  --[ SYN (Seq=X) ]----------------------------&gt;  Server  (Request sync)<br>
+            Client  &lt;-[ SYN-ACK (Seq=Y, Ack=X+1) ]-----------------  Server  (Acknowledge &amp; respond)<br>
+            Client  --[ ACK (Seq=X+1, Ack=Y+1) ]-----------------&gt;  Server  (Established, send data)
+          </div>
+          <p style="font-size:0.82rem;color:var(--on-surface-variant);">
+            <strong>Offensive Insight:</strong> Port scanners like Nmap exploit this mechanism using "SYN Stealth Scanning" (<code>-sS</code>): sending a SYN, waiting for SYN-ACK to prove the port is listening, then instantly resetting (RST) without completing the handshake to stay unlogged.
+          </p>
+        </div>
+      </div>
+
+      <!-- Term 3: OSI 7-Layer Model -->
+      <div class="term-card" id="term-osi">
+        <button class="term-header" onclick="toggleTerm('term-osi')">
+          <div class="term-title-wrap">
+            <span class="mono-label" style="color:var(--secondary);">03</span>
+            <strong style="font-size:1.1rem;">OSI 7-Layer Reference Model</strong>
+            <span class="term-tag-pill proto">Architecture</span>
+          </div>
+          <i data-lucide="chevron-down" style="width:18px;height:18px"></i>
+        </button>
+        <div class="term-body">
+          <p style="font-size:0.88rem;margin-top:var(--space-md);">
+            The conceptual framework standardising communication functions of a telecommunication or computing system:
+          </p>
+          <div class="grid-2col" style="margin-top:var(--space-sm);font-size:0.82rem;">
+            <div style="background-color:var(--surface-container-low);padding:var(--space-sm);border-radius:var(--rounded);">
+              <strong style="color:var(--secondary);">L7: Application</strong> – HTTP, DNS, SMTP, SSH (Bug bounty realm)<br>
+              <strong style="color:var(--secondary);">L6: Presentation</strong> – TLS/SSL, MIME, ASCII, Data Encryption<br>
+              <strong style="color:var(--secondary);">L5: Session</strong> – Sockets, RPC, Session Establishment &amp; Teardown<br>
+              <strong style="color:var(--tertiary);">L4: Transport</strong> – TCP, UDP, Port Addressing (80, 443, 22)
+            </div>
+            <div style="background-color:var(--surface-container-low);padding:var(--space-sm);border-radius:var(--rounded);">
+              <strong style="color:var(--primary);">L3: Network</strong> – IP Addresses (IPv4/IPv6), Routers, ICMP<br>
+              <strong style="color:var(--primary);">L2: Data Link</strong> – MAC Addresses, Ethernet Frames, Switches, ARP<br>
+              <strong style="color:var(--primary);">L1: Physical</strong> – Optical fibres, Cat6 copper, Radio frequencies
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Term 4: DNS -->
+      <div class="term-card" id="term-dns">
+        <button class="term-header" onclick="toggleTerm('term-dns')">
+          <div class="term-title-wrap">
+            <span class="mono-label" style="color:var(--secondary);">04</span>
+            <strong style="font-size:1.1rem;">DNS (Domain Name System)</strong>
+            <span class="term-tag-pill proto">Reconnaissance</span>
+          </div>
+          <i data-lucide="chevron-down" style="width:18px;height:18px"></i>
+        </button>
+        <div class="term-body">
+          <p style="font-size:0.88rem;margin-top:var(--space-md);">
+            The hierarchical directory resolving human-readable domain names (e.g. <code>target.com</code>) into machine-routable IP addresses.
+          </p>
+          <p style="font-size:0.85rem;color:var(--on-surface-variant);margin-top:var(--space-xs);">
+            <strong>Core Records:</strong> <code>A</code> (IPv4), <code>AAAA</code> (IPv6), <code>CNAME</code> (Canonical alias), <code>MX</code> (Mail server), <code>TXT</code> (Verification, SPF, DKIM).
+          </p>
+          <div class="code-snippet-box">
+            // Subdomain Takeover Risk Pattern:<br>
+            sub.target.com CNAME --&gt; old-bucket.s3.amazonaws.com (Status: 404 Not Found / Orphaned)<br>
+            Attacker Action: Claim "old-bucket" on AWS --&gt; Full Control of sub.target.com!
+          </div>
+        </div>
+      </div>
+
+      <!-- Term 5: SQL Injection -->
+      <div class="term-card" id="term-sqli">
+        <button class="term-header" onclick="toggleTerm('term-sqli')">
+          <div class="term-title-wrap">
+            <span class="mono-label" style="color:var(--primary);">05</span>
+            <strong style="font-size:1.1rem;">SQL Injection (SQLi)</strong>
+            <span class="term-tag-pill vuln">OWASP A03</span>
+          </div>
+          <i data-lucide="chevron-down" style="width:18px;height:18px"></i>
+        </button>
+        <div class="term-body">
+          <p style="font-size:0.88rem;margin-top:var(--space-md);">
+            Occurs when untrusted user input is directly concatenated into a dynamic SQL query string without sanitisation or parameter binding, allowing attackers to manipulate database commands.
+          </p>
+          <div class="code-snippet-box">
+            // Vulnerable Backend Code:<br>
+            $sql = "SELECT * FROM users WHERE username = '" . $_POST['user'] . "' AND password = '" . $_POST['pass'] . "'";<br><br>
+            // Exploit Payload in 'user' field:<br>
+            admin' OR '1'='1' -- -<br><br>
+            // Resulting Database Evaluation:<br>
+            SELECT * FROM users WHERE username = 'admin' OR '1'='1' -- -' AND password = '...'
+          </div>
+          <p style="font-size:0.82rem;color:var(--on-surface-variant);">
+            <strong>Defence:</strong> Use parameterised prepared statements (e.g. PDO in PHP, PreparedStatement in Java) and Object-Relational Mappers (ORMs).
+          </p>
+        </div>
+      </div>
+
+      <!-- Term 6: XSS -->
+      <div class="term-card" id="term-xss">
+        <button class="term-header" onclick="toggleTerm('term-xss')">
+          <div class="term-title-wrap">
+            <span class="mono-label" style="color:var(--primary);">06</span>
+            <strong style="font-size:1.1rem;">Cross-Site Scripting (XSS)</strong>
+            <span class="term-tag-pill vuln">OWASP A03</span>
+          </div>
+          <i data-lucide="chevron-down" style="width:18px;height:18px"></i>
+        </button>
+        <div class="term-body">
+          <p style="font-size:0.88rem;margin-top:var(--space-md);">
+            Enables attackers to inject malicious client-side JavaScript into web applications viewed by unsuspecting victims, leading to session hijacking, defacement, or credential theft.
+          </p>
+          <ul style="font-size:0.82rem;color:var(--on-surface-variant);line-height:1.7;padding-left:1rem;margin-top:var(--space-xs);">
+            <li><strong>Reflected XSS:</strong> Non-persistent payload injected via URL parameters, reflected in immediate HTTP response.</li>
+            <li><strong>Stored XSS:</strong> Persistent payload written into database (e.g. blog comments, profile name), executing on every viewer.</li>
+            <li><strong>DOM-based XSS:</strong> Vulnerability exists exclusively in client-side code where unsafe input from a source (e.g. <code>location.hash</code>) is passed to an execution sink (e.g. <code>innerHTML</code>).</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Term 7: IDOR -->
+      <div class="term-card" id="term-idor">
+        <button class="term-header" onclick="toggleTerm('term-idor')">
+          <div class="term-title-wrap">
+            <span class="mono-label" style="color:var(--primary);">07</span>
+            <strong style="font-size:1.1rem;">Insecure Direct Object References (IDOR)</strong>
+            <span class="term-tag-pill vuln">OWASP A01</span>
+          </div>
+          <i data-lucide="chevron-down" style="width:18px;height:18px"></i>
+        </button>
+        <div class="term-body">
+          <p style="font-size:0.88rem;margin-top:var(--space-md);">
+            A Broken Access Control flaw where an application exposes a direct identifier to internal database objects without validating whether the active session owns or has permission to view that resource.
+          </p>
+          <div class="code-snippet-box">
+            // Legitimate Request for User ID 1042:<br>
+            GET /api/v1/invoices/1042 HTTP/1.1<br>
+            Host: target.com<br>
+            Cookie: session=USER_1042_TOKEN<br><br>
+            // Tampered Request to Steal User 1043 Data:<br>
+            GET /api/v1/invoices/1043 HTTP/1.1  &lt;-- If 200 OK returned with victim PII, IDOR Confirmed!
+          </div>
+        </div>
+      </div>
+
+      <!-- Term 8: SSRF -->
+      <div class="term-card" id="term-ssrf">
+        <button class="term-header" onclick="toggleTerm('term-ssrf')">
+          <div class="term-title-wrap">
+            <span class="mono-label" style="color:var(--primary);">08</span>
+            <strong style="font-size:1.1rem;">Server-Side Request Forgery (SSRF)</strong>
+            <span class="term-tag-pill vuln">OWASP A10</span>
+          </div>
+          <i data-lucide="chevron-down" style="width:18px;height:18px"></i>
+        </button>
+        <div class="term-body">
+          <p style="font-size:0.88rem;margin-top:var(--space-md);">
+            Forces an internal web server to craft and send HTTP requests to arbitrary destinations chosen by an attacker, frequently targeting internal RFC 1918 networks, loopback addresses (<code>127.0.0.1</code>), or cloud metadata endpoints.
+          </p>
+          <div class="code-snippet-box">
+            // Exploiting an Avatar Import Feature:<br>
+            POST /profile/import-avatar HTTP/1.1<br>
+            Host: target.com<br>
+            {"avatar_url": "http://169.254.169.254/latest/meta-data/iam/security-credentials/admin-role"}<br><br>
+            // Response reveals AWS Cloud Secret Access Keys and Session Tokens!
+          </div>
+        </div>
+      </div>
+
+      <!-- Term 9: Burp Suite -->
+      <div class="term-card" id="term-burp">
+        <button class="term-header" onclick="toggleTerm('term-burp')">
+          <div class="term-title-wrap">
+            <span class="mono-label" style="color:var(--tertiary);">09</span>
+            <strong style="font-size:1.1rem;">Burp Suite</strong>
+            <span class="term-tag-pill" style="color:var(--tertiary);border-color:color-mix(in srgb,var(--tertiary) 40%,transparent);">Tooling</span>
+          </div>
+          <i data-lucide="chevron-down" style="width:18px;height:18px"></i>
+        </button>
+        <div class="term-body">
+          <p style="font-size:0.88rem;margin-top:var(--space-md);">
+            The premier graphical intercepting proxy and vulnerability testing platform created by PortSwigger. Considered the universal Swiss Army knife of modern web penetration testing and bug bounty hunting.
+          </p>
+          <p style="font-size:0.82rem;color:var(--on-surface-variant);margin-top:0.25rem;">
+            <strong>Core Modules:</strong> Proxy (Intercept, HTTP History), Target (Scope, Sitemap), Repeater (Manual packet replay), Intruder (Automated fuzzing), Decoder (Base64, URL, Hex conversion), Comparer (Response diffing).
+          </p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 5: SELF-CHECK QUIZ WIDGETS
+         ========================================================================== -->
+    <section id="quiz" class="portal-section">
+      <div class="section-header">
+        <span class="mono-label section-tag">// SECTION 05: TECHNICAL DRILL</span>
+        <h2>Offensive Knowledge Checkpoints</h2>
+        <p>Test your conceptual understanding across real-world offensive scenarios with instant feedback.</p>
+      </div>
+
+      <!-- Question 1 -->
+      <div class="quiz-card" id="quiz-block-1">
+        <div class="quiz-question">
+          1. During a TCP 3-Way Handshake, after the client transmits a SYN packet, what packet must the listening server return to continue establishing a connection?
+        </div>
+        <div class="quiz-options">
+          <button class="quiz-opt-btn" onclick="checkQuiz(1, 0)">
+            <span>A</span> <span>ACK packet with no sequence increment</span>
+          </button>
+          <button class="quiz-opt-btn" onclick="checkQuiz(1, 1)">
+            <span>B</span> <span>SYN-ACK packet containing its own sequence number and client Ack</span>
+          </button>
+          <button class="quiz-opt-btn" onclick="checkQuiz(1, 2)">
+            <span>C</span> <span>FIN packet to close the half-open socket</span>
+          </button>
+          <button class="quiz-opt-btn" onclick="checkQuiz(1, 3)">
+            <span>D</span> <span>HTTP 200 OK response header directly</span>
+          </button>
+        </div>
+        <div class="quiz-explanation" id="quiz-exp-1"></div>
+      </div>
+
+      <!-- Question 2 -->
+      <div class="quiz-card" id="quiz-block-2">
+        <div class="quiz-question">
+          2. Which of the following defines a DOM-based Cross-Site Scripting (XSS) vulnerability rather than Reflected or Stored XSS?
+        </div>
+        <div class="quiz-options">
+          <button class="quiz-opt-btn" onclick="checkQuiz(2, 0)">
+            <span>A</span> <span>The malicious payload is stored persistently in the database</span>
+          </button>
+          <button class="quiz-opt-btn" onclick="checkQuiz(2, 1)">
+            <span>B</span> <span>The server reflects the payload inside an HTML comment</span>
+          </button>
+          <button class="quiz-opt-btn" onclick="checkQuiz(2, 2)">
+            <span>C</span> <span>The execution flow exists purely on the client-side, reading from a source into an execution sink without server reflection</span>
+          </button>
+          <button class="quiz-opt-btn" onclick="checkQuiz(2, 3)">
+            <span>D</span> <span>It only executes in ancient Internet Explorer browsers</span>
+          </button>
+        </div>
+        <div class="quiz-explanation" id="quiz-exp-2"></div>
+      </div>
+
+      <!-- Question 3 -->
+      <div class="quiz-card" id="quiz-block-3">
+        <div class="quiz-question">
+          3. If a web application yields zero error messages and identical HTTP responses regardless of your injection string, how can you confirm a Blind SQL Injection?
+        </div>
+        <div class="quiz-options">
+          <button class="quiz-opt-btn" onclick="checkQuiz(3, 0)">
+            <span>A</span> <span>Injecting a time-delay command (e.g. <code>SLEEP(5)</code>) and measuring server response latency</span>
+          </button>
+          <button class="quiz-opt-btn" onclick="checkQuiz(3, 1)">
+            <span>B</span> <span>Sending 1,000 requests in 1 second to cause a DDoS</span>
+          </button>
+          <button class="quiz-opt-btn" onclick="checkQuiz(3, 2)">
+            <span>C</span> <span>Switching from GET to POST without changing parameters</span>
+          </button>
+          <button class="quiz-opt-btn" onclick="checkQuiz(3, 3)">
+            <span>D</span> <span>Inspecting client cookies in the browser</span>
+          </button>
+        </div>
+        <div class="quiz-explanation" id="quiz-exp-3"></div>
+      </div>
+
+      <!-- Question 4 -->
+      <div class="quiz-card" id="quiz-block-4">
+        <div class="quiz-question">
+          4. When testing an endpoint <code>/api/user/profile?id=5001</code>, changing <code>id</code> to <code>5002</code> reveals another user's private medical record. What vulnerability class is this?
+        </div>
+        <div class="quiz-options">
+          <button class="quiz-opt-btn" onclick="checkQuiz(4, 0)">
+            <span>A</span> <span>Cross-Site Request Forgery (CSRF)</span>
+          </button>
+          <button class="quiz-opt-btn" onclick="checkQuiz(4, 1)">
+            <span>B</span> <span>Insecure Direct Object Reference (IDOR / Broken Access Control)</span>
+          </button>
+          <button class="quiz-opt-btn" onclick="checkQuiz(4, 2)">
+            <span>C</span> <span>Server-Side Template Injection (SSTI)</span>
+          </button>
+          <button class="quiz-opt-btn" onclick="checkQuiz(4, 3)">
+            <span>D</span> <span>XML External Entity Injection (XXE)</span>
+          </button>
+        </div>
+        <div class="quiz-explanation" id="quiz-exp-4"></div>
+      </div>
+
+      <!-- Question 5 -->
+      <div class="quiz-card" id="quiz-block-5">
+        <div class="quiz-question">
+          5. Which IPv4 address is universally targeted in cloud environments (AWS, GCP, Azure) to extract IAM instance metadata via SSRF?
+        </div>
+        <div class="quiz-options">
+          <button class="quiz-opt-btn" onclick="checkQuiz(5, 0)">
+            <span>A</span> <span><code>192.168.1.1</code></span>
+          </button>
+          <button class="quiz-opt-btn" onclick="checkQuiz(5, 1)">
+            <span>B</span> <span><code>10.0.0.1</code></span>
+          </button>
+          <button class="quiz-opt-btn" onclick="checkQuiz(5, 2)">
+            <span>C</span> <span><code>169.254.169.254</code></span>
+          </button>
+          <button class="quiz-opt-btn" onclick="checkQuiz(5, 3)">
+            <span>D</span> <span><code>8.8.8.8</code></span>
+          </button>
+        </div>
+        <div class="quiz-explanation" id="quiz-exp-5"></div>
+      </div>
+
+      <!-- Question 6 -->
+      <div class="quiz-card" id="quiz-block-6">
+        <div class="quiz-question">
+          6. In Burp Suite Intruder, which attack type iterates through every combination of multiple payload lists across multiple positions (cartesian product)?
+        </div>
+        <div class="quiz-options">
+          <button class="quiz-opt-btn" onclick="checkQuiz(6, 0)">
+            <span>A</span> <span>Sniper</span>
+          </button>
+          <button class="quiz-opt-btn" onclick="checkQuiz(6, 1)">
+            <span>B</span> <span>Battering Ram</span>
+          </button>
+          <button class="quiz-opt-btn" onclick="checkQuiz(6, 2)">
+            <span>C</span> <span>Pitchfork</span>
+          </button>
+          <button class="quiz-opt-btn" onclick="checkQuiz(6, 3)">
+            <span>D</span> <span>Cluster Bomb</span>
+          </button>
+        </div>
+        <div class="quiz-explanation" id="quiz-exp-6"></div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 6: MASTER RESOURCE DIRECTORY
+         ========================================================================== -->
+    <section id="resources" class="portal-section">
+      <div class="section-header">
+        <span class="mono-label section-tag">// SECTION 06: REFERENCE CATALOGUE</span>
+        <h2>Master Training &amp; Tooling Directory</h2>
+        <p>Curated platforms, foundational literature, and community mentors recommended in the roadmap.</p>
+      </div>
+
+      <!-- Resource Filter Toolbar -->
+      <div class="resource-toolbar">
+        <div class="search-input-wrap">
+          <i data-lucide="search" class="search-icon" style="width:16px;height:16px;"></i>
+          <input type="text" id="resource-search-input" placeholder="Search resources, books, or platforms..." oninput="filterResources()">
+        </div>
+        <div class="filter-pills">
+          <button class="filter-pill active" onclick="setResourceCategory('all')">All</button>
+          <button class="filter-pill" onclick="setResourceCategory('labs')">Hands-on Labs</button>
+          <button class="filter-pill" onclick="setResourceCategory('books')">Literature</button>
+          <button class="filter-pill" onclick="setResourceCategory('learning')">Languages &amp; Theory</button>
+          <button class="filter-pill" onclick="setResourceCategory('platforms')">Hunting Platforms</button>
+        </div>
+      </div>
+
+      <!-- Resource Table -->
+      <div class="resource-table-wrap">
+        <table class="resource-table" id="master-resource-tbl">
+          <thead>
+            <tr>
+              <th>Resource &amp; Focus</th>
+              <th>Category</th>
+              <th>Cost Model</th>
+              <th>Difficulty Tier</th>
+              <th>Description &amp; Action</th>
+            </tr>
+          </thead>
+          <tbody id="resource-tbody">
+            <!-- Populated via JavaScript -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 7: LEGAL, SCOPE & ETHICAL BOUNDARY MANUAL
+         ========================================================================== -->
+    <section id="legal" class="portal-section">
+      <div class="section-header">
+        <span class="mono-label section-tag">// SECTION 07: RULES OF ENGAGEMENT</span>
+        <h2>Legal Boundaries &amp; Scope Enforcement</h2>
+        <p>The clear distinction between authorised research and criminal intrusion.</p>
+      </div>
+
+      <div class="ethics-grid">
+        <div class="rule-card allowed">
+          <span class="mono-label" style="color:var(--positive);">AUTHORISED BEHAVIOUR // IN-SCOPE</span>
+          <h3 style="margin:var(--space-xs) 0 var(--space-sm);color:var(--positive);">Safe Harbour &amp; Good Faith</h3>
+          <ul style="font-size:0.85rem;line-height:1.7;color:var(--on-surface);padding-left:1rem;">
+            <li>Strictly test domains and subdomains explicitly listed under "In-Scope".</li>
+            <li>Stop testing immediately once proof-of-concept (PoC) impact is validated.</li>
+            <li>Use dedicated test accounts created specifically for vulnerability research.</li>
+            <li>Coordinate disclosure directly with the designated security team via official channels.</li>
+            <li>Provide clear, reproducible steps so developers can patch expediently.</li>
+          </ul>
+        </div>
+
+        <div class="rule-card prohibited">
+          <span class="mono-label" style="color:var(--error);">PROHIBITED ACTS // CRIMINAL VIOLATION</span>
+          <h3 style="margin:var(--space-xs) 0 var(--space-sm);color:var(--error);">Severe Legal Penalties</h3>
+          <ul style="font-size:0.85rem;line-height:1.7;color:var(--on-surface);padding-left:1rem;">
+            <li>Never perform Denial of Service (DoS/DDoS) stress testing against servers.</li>
+            <li>Never attempt Social Engineering, Phishing, or Physical intrusion against staff.</li>
+            <li>Never exfiltrate, delete, or alter customer personally identifiable data (PII).</li>
+            <li>Never publicly disclose bugs prior to full remediation and explicit sign-off.</li>
+            <li>Attacking out-of-scope infrastructure violates international anti-hacking legislation.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Report Template Generator -->
+      <div class="report-gen-box">
+        <span class="mono-label" style="color:var(--secondary);">INTERACTIVE TOOL: TRIAGE REPORT GENERATOR</span>
+        <h3 style="margin:var(--space-xs) 0 var(--space-sm);">Generate a Professional Bug Bounty Submission</h3>
+        <p style="font-size:0.85rem;margin-bottom:var(--space-md);">
+          Draft standard, triage-ready reports formatted to accelerate verification and maximum bounty payout.
+        </p>
+
+        <div class="input-row">
+          <div class="field-group">
+            <label for="rep-title">Vulnerability Title</label>
+            <input type="text" id="rep-title" value="IDOR on /api/v1/user/invoices Leaking Customer PII">
+          </div>
+          <div class="field-group">
+            <label for="rep-target">Target Domain</label>
+            <input type="text" id="rep-target" value="app.example-target.com">
+          </div>
+          <div class="field-group">
+            <label for="rep-vuln">Vulnerability Type</label>
+            <select id="rep-vuln">
+              <option value="Broken Access Control (IDOR)">Broken Access Control (IDOR)</option>
+              <option value="Cross-Site Scripting (Reflected XSS)">Cross-Site Scripting (Reflected XSS)</option>
+              <option value="SQL Injection (Union-based)">SQL Injection (Union-based)</option>
+              <option value="Server-Side Request Forgery (SSRF)">Server-Side Request Forgery (SSRF)</option>
+              <option value="Security Misconfiguration">Security Misconfiguration</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="rep-severity">CVSS Severity</label>
+            <select id="rep-severity">
+              <option value="High (CVSS 7.5)">High (CVSS 7.5)</option>
+              <option value="Critical (CVSS 9.8)">Critical (CVSS 9.8)</option>
+              <option value="Medium (CVSS 5.3)">Medium (CVSS 5.3)</option>
+              <option value="Low (CVSS 3.1)">Low (CVSS 3.1)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-group" style="margin-bottom:var(--space-md);">
+          <label for="rep-desc">Steps to Reproduce (One Per Line)</label>
+          <textarea id="rep-desc" rows="3">1. Log in with low-privileged account test_user_a.
+2. Intercept GET request to /api/v1/user/invoices?id=1042.
+3. Modify id parameter to 1043 belonging to victim user_b.
+4. Observe HTTP 200 containing victim billing address and credit card last 4 digits.</textarea>
+        </div>
+
+        <button class="btn-cyber cyan" onclick="generateAndCopyReport()">
+          <i data-lucide="copy" style="width:14px;height:14px"></i> Generate &amp; Copy Markdown Report
+        </button>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SECTION 8: DAILY INTERACTIVE CHECKLIST & STUDY CALCULATOR
+         ========================================================================== -->
+    <section id="habits" class="portal-section">
+      <div class="section-header">
+        <span class="mono-label section-tag">// SECTION 08: DISCIPLINE SYSTEM</span>
+        <h2>Daily Hacker Habit Tracker &amp; Schedule Modeller</h2>
+        <p>Consistency defeats raw intellect. Maintain daily momentum across coding, lab testing, and writeups.</p>
+      </div>
+
+      <div class="grid-2col">
+        <!-- Daily Checklist -->
+        <div class="cyber-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--space-sm);">
+            <span class="mono-label" style="color:var(--secondary);">DAILY DISCIPLINE LOG</span>
+            <button class="copy-domain-btn" onclick="resetDailyHabits()">Reset All</button>
+          </div>
+          <h3 style="margin-bottom:var(--space-xs);">Recommended Daily Routine</h3>
+          <p style="font-size:0.85rem;">Check items daily to track adherence and cultivate relentless muscle memory.</p>
+
+          <div class="habit-checklist">
+            <div class="habit-item" id="habit-item-1" onclick="toggleHabit('h1')">
+              <div style="display:flex;align-items:center;gap:0.75rem;">
+                <input type="checkbox" id="h1" onclick="event.stopPropagation(); toggleHabit('h1');">
+                <div>
+                  <div class="habit-title" style="font-size:0.9rem;font-weight:600;">1 Hour Scripting &amp; Automation</div>
+                  <span style="font-size:0.75rem;color:var(--on-surface-variant);">Python scripts, Bash one-liners, or regex payload generation</span>
+                </div>
+              </div>
+              <span class="term-tag-pill">60m</span>
+            </div>
+
+            <div class="habit-item" id="habit-item-2" onclick="toggleHabit('h2')">
+              <div style="display:flex;align-items:center;gap:0.75rem;">
+                <input type="checkbox" id="h2" onclick="event.stopPropagation(); toggleHabit('h2');">
+                <div>
+                  <div class="habit-title" style="font-size:0.9rem;font-weight:600;">2 Hours Practical Laboratory Solving</div>
+                  <span style="font-size:0.75rem;color:var(--on-surface-variant);">PortSwigger Web Security Academy or TryHackMe rooms</span>
+                </div>
+              </div>
+              <span class="term-tag-pill">120m</span>
+            </div>
+
+            <div class="habit-item" id="habit-item-3" onclick="toggleHabit('h3')">
+              <div style="display:flex;align-items:center;gap:0.75rem;">
+                <input type="checkbox" id="h3" onclick="event.stopPropagation(); toggleHabit('h3');">
+                <div>
+                  <div class="habit-title" style="font-size:0.9rem;font-weight:600;">1 Disclosed Bug Bounty Writeup Read</div>
+                  <span style="font-size:0.75rem;color:var(--on-surface-variant);">Analyse how high-severity bugs were found and bypassed in the wild</span>
+                </div>
+              </div>
+              <span class="term-tag-pill">30m</span>
+            </div>
+
+            <div class="habit-item" id="habit-item-4" onclick="toggleHabit('h4')">
+              <div style="display:flex;align-items:center;gap:0.75rem;">
+                <input type="checkbox" id="h4" onclick="event.stopPropagation(); toggleHabit('h4');">
+                <div>
+                  <div class="habit-title" style="font-size:0.9rem;font-weight:600;">Structured Note Taking &amp; Methodology Log</div>
+                  <span style="font-size:0.75rem;color:var(--on-surface-variant);">Document payloads, test commands, and edge cases in your second brain</span>
+                </div>
+              </div>
+              <span class="term-tag-pill">20m</span>
+            </div>
+
+            <div class="habit-item" id="habit-item-5" onclick="toggleHabit('h5')">
+              <div style="display:flex;align-items:center;gap:0.75rem;">
+                <input type="checkbox" id="h5" onclick="event.stopPropagation(); toggleHabit('h5');">
+                <div>
+                  <div class="habit-title" style="font-size:0.9rem;font-weight:600;">Digital Hygiene &amp; Distraction Filter</div>
+                  <span style="font-size:0.75rem;color:var(--on-surface-variant);">Keep feeds curated purely for offensive security research</span>
+                </div>
+              </div>
+              <span class="term-tag-pill">Daily</span>
+            </div>
+
+            <div class="habit-item" id="habit-item-6" onclick="toggleHabit('h6')">
+              <div style="display:flex;align-items:center;gap:0.75rem;">
+                <input type="checkbox" id="h6" onclick="event.stopPropagation(); toggleHabit('h6');">
+                <div>
+                  <div class="habit-title" style="font-size:0.9rem;font-weight:600;">Live Target Reconnaissance / Recon Check</div>
+                  <span style="font-size:0.75rem;color:var(--on-surface-variant);">Map subdomains, inspect endpoints, or monitor changes on in-scope targets</span>
+                </div>
+              </div>
+              <span class="term-tag-pill">60m</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Study Modeller -->
+        <div class="calculator-box">
+          <span class="mono-label" style="color:var(--tertiary);">TIME INVESTMENT MODELLER</span>
+          <h3 style="margin:var(--space-xs) 0 var(--space-sm);">Customise Your Weekly Study Commitment</h3>
+          <p style="font-size:0.85rem;">
+            Modulate your available weekly study hours to project realistic completion timelines across all 6 roadmap phases (360 total hours).
+          </p>
+
+          <div class="calc-slider-wrap">
+            <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:0.5rem;">
+              <span style="font-family:var(--font-label);font-size:0.85rem;">Weekly Available Commitment:</span>
+              <strong id="slider-hours-display" style="font-size:1.4rem;color:var(--secondary);font-family:var(--font-headline);">15 Hours/wk</strong>
+            </div>
+            <input type="range" id="weekly-hours-slider" min="5" max="40" step="1" value="15" oninput="updateCalculator(this.value)">
+          </div>
+
+          <div class="calc-metrics-grid">
+            <div class="calc-metric-pill">
+              <span class="lbl">Total Weeks</span>
+              <div class="num" id="calc-weeks">24.0</div>
+            </div>
+            <div class="calc-metric-pill">
+              <span class="lbl">Scripting (25%)</span>
+              <div class="num" id="calc-scripting">3.8h</div>
+            </div>
+            <div class="calc-metric-pill">
+              <span class="lbl">Hands-on Labs (50%)</span>
+              <div class="num" id="calc-labs">7.5h</div>
+            </div>
+            <div class="calc-metric-pill">
+              <span class="lbl">Theory &amp; Writeups (25%)</span>
+              <div class="num" id="calc-theory">3.8h</div>
+            </div>
+          </div>
+
+          <div class="code-snippet-box" style="margin-top:var(--space-md);font-size:0.78rem;">
+            <span style="color:var(--secondary);">PROJECTED COMPLETION PACE:</span><br>
+            <span id="calc-pace-advice">At 15 hours per week, you will complete the foundational roadmap in exactly 24 weeks (6 months) with balanced theoretical and laboratory retention.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="portal-footer">
+      <p style="margin-bottom:var(--space-xs);">
+        The Bug Bounty Hunter Blueprint &amp; Interactive Portal // Built for educational and defensive security enlightenment.
+      </p>
+      <p style="font-size:0.75rem;color:var(--on-surface-muted);">
+        Always adhere strictly to authorized scopes, safe harbour policies, and national legislation.
+      </p>
+    </footer>
+
+  </div>
+
+  <!-- Toast feedback popup -->
+  <div id="toast" class="toast-msg">
+    <i data-lucide="check" style="width:16px;height:16px;color:var(--secondary);"></i>
+    <span id="toast-text">Action completed successfully</span>
+  </div>
+
+  <api-shim></api-shim>
+
+  <script src="script.js"></script>
+</body>
+</html>
